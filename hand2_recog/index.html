@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand Landmark Detection with p5.js and MediaPipe</title>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ml5@latest/dist/ml5.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div id="canvas-container">
+            <video id="video" autoplay></video>
+        </div>
+        <div id="controls">
+            <h3>Hand Pose Classifier</h3>
+            <div class="pose-section">
+                <h4>Pose A</h4>
+                <button id="learnA">Learn Pose A</button>
+                <span id="countA">Examples: 0</span>
+            </div>
+            <div class="pose-section">
+                <h4>Pose B</h4>
+                <button id="learnB">Learn Pose B</button>
+                <span id="countB">Examples: 0</span>
+            </div>
+            <div class="pose-section">
+                <h4>Pose C</h4>
+                <button id="learnC">Learn Pose C</button>
+                <span id="countC">Examples: 0</span>
+            </div>
+            <button id="clear">Clear All</button>
+            <div id="prediction">
+                <h4>Prediction</h4>
+                <div id="result">Make a hand pose...</div>
+                <div id="confidence"></div>
+            </div>
+        </div>
+    </main>
+    <script src="sketch.js"></script>
+</body>
+</html>

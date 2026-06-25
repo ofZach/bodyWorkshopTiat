@@ -1,0 +1,99 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: black;            /* black page background */
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+#canvas-container {
+  flex-shrink: 0;
+}
+
+/* Hide the unused <video> tag — p5 creates its own hidden capture */
+#video {
+  display: none;
+}
+
+/* Grow the canvas with the window height, keeping the video's 4:3 shape.
+   (width: auto lets the canvas keep its 640x480 proportions) */
+#canvas-container canvas {
+  display: block;
+  height: calc(100vh - 40px);
+  width: auto;
+  border: 1px solid #ccc;
+}
+
+#controls {
+  min-width: 250px;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.pose-section {
+  margin-bottom: 15px;
+  padding: 10px;
+  background: white;
+  border-radius: 5px;
+}
+
+.pose-section h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+#clear {
+  background: #dc3545;
+  width: 100%;
+  margin-top: 10px;
+}
+
+#clear:hover {
+  background: #c82333;
+}
+
+#prediction {
+  margin-top: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 5px;
+  border: 2px solid #28a745;
+}
+
+#result {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+#confidence {
+  font-size: 14px;
+  color: #666;
+}
+

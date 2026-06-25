@@ -1,0 +1,22 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: black;            /* black page background */
+}
+
+/* Center the canvas in the middle of the page */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hide the unused <video> tag — p5 creates its own hidden capture */
+#video {
+  display: none;
+}
+
+canvas {
+  display: block;
+}
